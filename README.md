@@ -2,6 +2,8 @@
 
 Backend & Full-Stack Engineer focused on resilient **Java 21 / Spring Boot** systems, **PostgreSQL**, event-driven architecture, observability, and **React + TypeScript** frontends.
 
+**Connect:** [LinkedIn](https://www.linkedin.com/in/sudhanshu-shekhar-b357003b6/)
+
 ---
 
 ### Featured Projects
